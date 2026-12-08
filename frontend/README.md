@@ -35,10 +35,6 @@ If you are developing an API-only app and want to remove the frontend, you can d
 
 - In the `compose.override.yml` file, remove the `playwright` service.
 
-- In the `.github/workflows/deploy.yml` file, remove the **Set up Bun**, **Install frontend dependencies**, and **Build frontend** steps.
-
-- In the `.fastapicloudignore` file, remove the `!backend/app/frontend/` entry.
-
 Done, you now have an API-only app. 🤓
 
 ## Generate Client
@@ -93,7 +89,7 @@ The frontend code is structured as follows:
 
 ## End-to-End Testing with Playwright
 
-For local changes, run Playwright in the isolated stack described in the [quality checks guide](../context/guides/quality-checks.md). From the repository root, `bash scripts/test-isolated.sh browser tests/items.spec.ts` runs the Items tests.
+For local changes, run Playwright in the isolated stack described in the [quality checks guide](../docs/workflows/quality-checks.md). From the repository root, `bash scripts/test-isolated.sh browser tests/items.spec.ts` runs the Items tests.
 
 The frontend includes initial end-to-end tests using Playwright. To run the tests, you need to have the Docker Compose stack running. Start the stack with the following command:
 
