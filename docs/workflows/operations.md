@@ -131,7 +131,7 @@ Adminer 是模板自带的图形化数据库管理工具。已有本地覆盖文
 | 自托管生产环境 | 将通过测试的 `develop` 版本经发布 PR 合入 `master`，在 `master` 手动运行 **Deploy with Docker Compose** | `PRODUCTION_COMPOSE_DEPLOY_ENABLED=true`，目标服务器的 Runner 带有 `fullstack-production` 标签。 |
 | FastAPI Cloud 生产环境 | 发布 PR 合入 `master` 后，在该分支手动运行 **Deploy** | 已配置应用、生产数据库与部署凭据，并设置 `PRODUCTION_CLOUD_DEPLOY_ENABLED=true`。 |
 
-查生产部署时以实际选中分支的配置为准，`develop` 上的工作流改动要经发布 PR 才会进入 `master`。部署后核对运行记录上的分支、提交和结果，再访问目标环境的应用及其 `/docs`。合并后没有 Cloud 发布记录时，查[触发条件的变更经过](../questions/cloud-deploy-trigger.md)。
+查生产部署时以实际选中分支的配置为准，`develop` 上的工作流改动要经发布 PR 才会进入 `master`。部署后核对运行记录上的分支、提交和结果，再访问目标环境的应用及其 `/docs`。合并后没有 Cloud 发布记录时，查[触发条件的变更经过](../troubleshooting/cloud-deploy-trigger.md)。
 
 | 任务 | 入口 |
 | --- | --- |

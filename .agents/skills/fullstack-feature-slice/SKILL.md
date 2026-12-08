@@ -10,7 +10,7 @@ description: >-
 
 ## 前置准备
 
-1. 确认已在 `worktrees/` 下的 `feat/*` 任务工作树中操作（参见 [`context/guides/worktree-workflow.md`](../../../context/guides/worktree-workflow.md)）。
+1. 确认已在 `worktrees/` 下的 `feat/*` 任务工作树中操作（参见 [`docs/workflows/worktree-workflow.md`](../../../docs/workflows/worktree-workflow.md)）。
 2. 先查阅 [`docs/domain/glossary-and-invariants.md`](../../../docs/domain/glossary-and-invariants.md) 与 [`docs/architecture/auth-and-permissions.md`](../../../docs/architecture/auth-and-permissions.md)，确认新实体的所有权隔离策略（Owner-or-Superuser vs 全局管理员）与字段精度不变量。
 
 ## 执行步骤
@@ -52,7 +52,7 @@ bash ./scripts/generate-client.sh
 
 ### 第 6 步：运行隔离验证门禁与文档同步
 
-从工作树根目录按改动范围执行闭环验收（参见 [`context/guides/quality-checks.md`](../../../context/guides/quality-checks.md)）：
+从工作树根目录按改动范围执行闭环验收（参见 [`docs/workflows/quality-checks.md`](../../../docs/workflows/quality-checks.md)）：
 
 ```bash
 (cd backend && uv run --locked bash scripts/lint.sh)

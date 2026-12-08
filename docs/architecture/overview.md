@@ -8,7 +8,7 @@
 
 ```mermaid
 flowchart LR
-    subgraph Dev["本地开发态 (context/guides/operations.md)"]
+    subgraph Dev["本地开发态 (docs/workflows/operations.md)"]
         BrowserDev["浏览器"] -->|"http://localhost:5173"| Vite["Vite Dev Server (:5173)"]
         BrowserDev -->|"CORS /api/v1/*"| FastAPIDev["FastAPI Dev (:8000)"]
         FastAPIDev -->|"127.0.0.1:5432"| PGDev["PostgreSQL 18 (Docker)"]

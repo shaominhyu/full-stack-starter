@@ -1,13 +1,15 @@
-# 排障检索入口
+# 排障案例库索引
 
-遇到报错、构建失败或运行表现与预期不符时，按问题性质从以下两个入口检索：
+遇到报错、构建失败、门禁拦截或部署表现与预期不符时，按症状从以下专题检索：
 
-| 问题类型 | 查阅位置 | 说明 |
-| --- | --- | --- |
-| **代码契约、配置校验、查重门禁与工作树工具链共性踩坑** | [代码契约与工具链高频踩坑速查](common-pitfalls.md) | 适用于所有基于本 Starter 开发的分支与下游项目（OpenAPI SDK 未同步、默认密钥报错、AST/jscpd 拦截、工作树技能软链修复等）。 |
-| **本仓库特定 CI/CD 流水线演进与环境部署疑案** | [项目脉络问题库](../../context/questions/)（首页见 [context/README.md](../../context/README.md)） | 例如 [合并后为什么没有看到 FastAPI Cloud 发布？](../../context/questions/cloud-deploy-trigger.md)，附带具体历史提交与配置变更证据链。 |
+| 专题文档 | 覆盖的典型症状与查找线索 |
+| --- | --- |
+| [代码契约与工具链高频踩坑速查](common-pitfalls.md) | 修改后端接口后前端构建报错或 `Generate Frontend SDK` 失败；非开发环境下 `SECRET_KEY is "changethis"` 抛错；`check-duplication.sh` 报 `ast-grep` / `jscpd` 拦截；新建 `worktrees/*` 后第三方包技能软链悬空。 |
+| [合并后为什么没有看到 FastAPI Cloud 发布？](cloud-deploy-trigger.md) | PR 合并到 `develop` 或 `master` 后 GitHub Actions 没有自动触发 `Deploy`；手动运行 `Deploy` 工作流后作业被跳过（`PRODUCTION_CLOUD_DEPLOY_ENABLED` 开关与分支条件）。 |
 
-## 新增排障记录的归档原则
+## 新增排障案例的规范
 
-- 如果是**代码框架或开发工具链的共性机制问题**（任何克隆本模板的人都会遇到），补充到 [`common-pitfalls.md`](common-pitfalls.md) 或在本目录下按症状新建专题 Markdown。
-- 如果是**本仓库某次工作流调整、环境变量开关或线上部署策略引起的变化**，按 [`context/questions/README.md`](../../context/questions/README.md) 模板记录并登记到 [`context/README.md`](../../context/README.md)。
+使用 `/learn` 或手动沉淀新的排障经验时：
+
+1. 若属于精简的通用开发工具链踩坑，直接追加至 [`common-pitfalls.md`](common-pitfalls.md)。
+2. 若属于独立专题（包含复杂触发条件、历史演进背景或核对来源），在本目录下新建 `<symptom-slug>.md`，并在上方表格登记症状关键词与入口链接。

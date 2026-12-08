@@ -101,15 +101,19 @@ def check_skills(repo_root: Path) -> list[str]:
 
 def iter_markdown_files(repo_root: Path) -> list[Path]:
     files: list[Path] = []
-    for root_doc in ("AGENTS.md", "README.md"):
-        candidate = repo_root / root_doc
+    for doc_rel in (
+        "AGENTS.md",
+        "README.md",
+        "backend/README.md",
+        "frontend/README.md",
+    ):
+        candidate = repo_root / doc_rel
         if candidate.is_file():
             files.append(candidate)
 
-    for folder in ("docs", "context"):
-        base = repo_root / folder
-        if base.is_dir():
-            files.extend(sorted(base.rglob("*.md")))
+    docs_dir = repo_root / "docs"
+    if docs_dir.is_dir():
+        files.extend(sorted(docs_dir.rglob("*.md")))
 
     skills_dir = repo_root / ".agents" / "skills"
     if skills_dir.is_dir():

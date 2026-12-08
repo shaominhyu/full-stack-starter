@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | [ADR-001](001-openapi-codegen-and-generated-artifacts.md) | OpenAPI 强类型客户端与邮件模板生成产物管控 | Accepted | `frontend/src/client/`、`backend/app/email-templates/`、`scripts/generate-client.sh` |
 | [ADR-002](002-isolated-testing-and-structural-reuse-guards.md) | 隔离容器测试栈与 AST 结构化复用门禁 | Accepted | `scripts/test-isolated.sh`、`scripts/check-duplication.sh`、`.ast-grep/` |
-| [ADR-003](003-three-layer-human-agent-knowledge-base.md) | 三层人机共读知识库与上下文预算治理 | Accepted | `AGENTS.md`、`GEMINI.md`、`docs/`、`context/`、`.agents/skills/` |
+| [ADR-003](003-three-layer-human-agent-knowledge-base.md) | 三层人机共读知识库与上下文预算治理 | Accepted | `AGENTS.md`、`GEMINI.md`、`docs/`、`.agents/skills/` |
 
 ## 何时新增或修订 ADR
 
