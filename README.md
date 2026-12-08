@@ -1,6 +1,6 @@
 # Full Stack Starter
 
-Based on [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template). See the [MIT license](LICENSE) and the [branch and worktree workflow](docs/worktree-workflow.md).
+Based on [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template). See the [MIT license](LICENSE) and the [branch and worktree workflow](docs/workflows/worktree-workflow.md).
 
 [![Test Docker Compose](../../actions/workflows/test-docker-compose.yml/badge.svg)](../../actions/workflows/test-docker-compose.yml)
 [![Test Backend](../../actions/workflows/test-backend.yml/badge.svg)](../../actions/workflows/test-backend.yml)
@@ -18,7 +18,6 @@ Based on [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fas
   - 🤖 An automatically generated frontend client.
   - 🧪 [Playwright](https://playwright.dev) for end-to-end testing.
   - 🦇 Dark mode support.
-- ☁️ [FastAPI Cloud](https://fastapicloud.com) for deployment.
 - 🐋 [Docker Compose](https://www.docker.com) for local services and self-hosted deployment.
   - 📞 [Traefik](https://traefik.io) as a reverse proxy with automatic HTTPS.
 - 🔒 Secure password hashing by default.
@@ -71,8 +70,6 @@ Frontend docs: [frontend/README.md](./frontend/README.md).
 
 ## Deployment
 
-FastAPI Cloud deployment: [deployment.md](./deployment.md).
-
 Self-hosted deployment with Docker Compose: [deployment-docker-compose.md](./deployment-docker-compose.md).
 
 ## Development
@@ -81,9 +78,7 @@ General development docs: [development.md](./development.md).
 
 This includes the local FastAPI and Vite workflow, Docker Compose services, `.env` configuration, and more.
 
-## Release Notes
-
-Check the file [release-notes.md](./release-notes.md).
+For the three-layer human-agent knowledge base (system architecture, domain invariants, workflows, ADRs, troubleshooting, and agent skills), see [docs/README.md](./docs/README.md) and [GEMINI.md](./GEMINI.md).
 
 ## License
 
