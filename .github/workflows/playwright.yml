@@ -37,11 +37,12 @@ jobs:
       with:
         filters: |
           changed:
-            - backend/**
-            - frontend/**
-            - .env
-            - compose*.yml
-            - .github/workflows/playwright.yml
+            - 'backend/**'
+            - 'frontend/**'
+            - '!**.md'
+            - '.env'
+            - 'compose*.yml'
+            - '.github/workflows/playwright.yml'
 
   test-playwright:
     needs:

@@ -44,7 +44,6 @@ flowchart TD
 - **排障案例库（`troubleshooting/`）**
   - [排障检索入口](troubleshooting/README.md)
   - [代码契约与工具链高频踩坑速查](troubleshooting/common-pitfalls.md)
-  - [合并后为什么没有看到 FastAPI Cloud 发布？](troubleshooting/cloud-deploy-trigger.md)
 
 ## 3. 知识库零腐烂维护闭环
 

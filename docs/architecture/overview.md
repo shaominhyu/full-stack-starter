@@ -15,10 +15,10 @@ flowchart LR
         FastAPIDev -->|"127.0.0.1:1025"| Mailpit["Mailpit (:1025 SMTP / :8025 Web)"]
     end
 
-    subgraph Prod["生产部署态 (FastAPI Cloud / Docker Compose + Traefik)"]
-        BrowserProd["浏览器"] -->|"HTTPS 同源请求"| Proxy["Traefik / Cloud Ingress"]
+    subgraph Prod["生产部署态 (自托管 Docker Compose + Traefik)"]
+        BrowserProd["浏览器"] -->|"HTTPS 同源请求"| Proxy["Traefik 反向代理"]
         Proxy -->|"/* 静态资源 + /api/v1/* 接口"| FastAPIProd["FastAPI App (app.frontend 挂载构建产物)"]
-        FastAPIProd -->|"postgresql+psycopg://"| PGProd["生产 PostgreSQL"]
+        FastAPIProd -->|"postgresql+psycopg://"| PGProd["生产 PostgreSQL 18"]
         FastAPIProd -->|"SMTP TLS/SSL"| SMTPProd["外部 SMTP 服务"]
     end
 ```

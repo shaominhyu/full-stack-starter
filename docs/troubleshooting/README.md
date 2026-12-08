@@ -5,7 +5,6 @@
 | 专题文档 | 覆盖的典型症状与查找线索 |
 | --- | --- |
 | [代码契约与工具链高频踩坑速查](common-pitfalls.md) | 修改后端接口后前端构建报错或 `Generate Frontend SDK` 失败；非开发环境下 `SECRET_KEY is "changethis"` 抛错；`check-duplication.sh` 报 `ast-grep` / `jscpd` 拦截；新建 `worktrees/*` 后第三方包技能软链悬空。 |
-| [合并后为什么没有看到 FastAPI Cloud 发布？](cloud-deploy-trigger.md) | PR 合并到 `develop` 或 `master` 后 GitHub Actions 没有自动触发 `Deploy`；手动运行 `Deploy` 工作流后作业被跳过（`PRODUCTION_CLOUD_DEPLOY_ENABLED` 开关与分支条件）。 |
 
 ## 新增排障案例的规范
 
