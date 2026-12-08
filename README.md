@@ -1,6 +1,6 @@
 # Full Stack Starter
 
-Based on [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template). See the [MIT license](LICENSE) and the [branch and worktree workflow](context/guides/worktree-workflow.md).
+Based on [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template). See the [MIT license](LICENSE) and the [branch and worktree workflow](docs/workflows/worktree-workflow.md).
 
 [![Test Docker Compose](../../actions/workflows/test-docker-compose.yml/badge.svg)](../../actions/workflows/test-docker-compose.yml)
 [![Test Backend](../../actions/workflows/test-backend.yml/badge.svg)](../../actions/workflows/test-backend.yml)
@@ -81,7 +81,7 @@ General development docs: [development.md](./development.md).
 
 This includes the local FastAPI and Vite workflow, Docker Compose services, `.env` configuration, and more.
 
-For project-specific workflows and troubleshooting history, see the [project context index](./context/README.md).
+For the three-layer human-agent knowledge base (system architecture, domain invariants, workflows, ADRs, troubleshooting, and agent skills), see [docs/README.md](./docs/README.md) and [GEMINI.md](./GEMINI.md).
 
 ## Release Notes
 
