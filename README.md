@@ -83,6 +83,8 @@ This includes the local FastAPI and Vite workflow, Docker Compose services, `.en
 
 For project-specific workflows and troubleshooting history, see the [project context index](./context/README.md).
 
+For the three-layer human-agent knowledge base (system architecture, domain invariants, ADRs, and on-demand agent skills), see [docs/README.md](./docs/README.md) and [GEMINI.md](./GEMINI.md).
+
 ## Release Notes
 
 Check the file [release-notes.md](./release-notes.md).
